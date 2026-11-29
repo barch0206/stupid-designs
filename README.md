@@ -1,11 +1,11 @@
 # Stupid Designs (`https://stupiddesigns.com`)
 Documentation for the Stupid Designs website
 
-A full-stack parody e-commerce application showcasing deliberately bad software practices, absurd system-design concepts, and satirical tech products, paired with a Spring Boot backend and React frontend.
+A full-stack e-commerce application showcasing deliberately bad software practices, system-design concepts, and more, paired with a Spring Boot backend and React frontend.
 
 ## Overview
 
-- **Frontend (`Useless Products Frontend`):** React storefront for browsing satirical products, categories, and search results, managing a shopping cart, stepping through delivery and payment selection, and viewing a humorous order confirmation, alongside corporate-life hacks, jokes, complexity guides, and fictional system-design examples. (https://github.com/barch0206/Useless-products-frontend)
+- **Frontend (`Useless Products Frontend`):** React storefront for browsing satirical products, categories, and search results, managing a shopping cart, stepping through delivery and payment selection, and viewing a humorous order confirmation, alongside corporate-life hacks, jokes, complexity guides, and system-design examples. (https://github.com/barch0206/Useless-products-frontend)
 - **Backend (`Useless-Products-Backend`):** Spring Boot service providing a PostgreSQL-backed product catalog, pagination, filtering, search, random sampling, JWT + refresh-token authentication with Argon2id, Bucket4j rate limiting, per-user carts, and stock-aware simulated checkout.
 (https://github.com/barch0206/Useless-Products-Backend)
 
@@ -13,7 +13,7 @@ A full-stack parody e-commerce application showcasing deliberately bad software 
 
 | Layer | Technologies |
 |---|---|
-| Frontend | React, local JSON/data modules, Docker, Nginx |
+| Frontend | React, local JSON/data modules, Docker |
 | Backend | Java 17+, Spring Boot 3.2, Spring Web, Spring Security, JPA/Hibernate, PostgreSQL, OAuth2 JWT, Argon2id, Bucket4j, Maven |
 | Deployment | Docker, Nginx, Maven |
 
