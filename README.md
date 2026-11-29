@@ -1,4 +1,4 @@
-# Stupid Designs (`stupiddesigns.com`)
+# Stupid Designs (`https://stupiddesigns.com`)
 Documentation for the Stupid Designs website
 
 A full-stack parody e-commerce application showcasing deliberately bad software practices, absurd system-design concepts, and satirical tech products, paired with a Spring Boot backend and React frontend.
